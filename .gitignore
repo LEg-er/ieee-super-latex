@@ -1,0 +1,12 @@
+.DS_Store
+*.aux
+*.log
+*.out
+*.toc
+*.blg
+*.bbl
+*.synctez.gz
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+Thumbs.db

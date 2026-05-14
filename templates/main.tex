@@ -1,0 +1,61 @@
+% ============================================================
+%  main.tex — IEEEtran Journal Paper Skeleton
+%  Part of IEEESuperLaTeX v1.0
+%  Compile: pdflatex → bibtex → pdflatex → pdflatex
+% ============================================================
+\documentclass[journal]{IEEEtran}
+
+% --- Core packages ---
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{cite}
+\usepackage{url}
+\usepackage{textcomp}
+\usepackage{siunitx}
+\usepackage[caption=false,font=footnotesize]{subfig}
+
+% --- Custom commands ---
+\input{commands}
+
+% --- Metadata ---
+\title{Paper Title Goes Here}
+\author{Author One,~\IEEEmembership{Member,~IEEE,}
+        Author Two,~\IEEEmembership{Fellow,~IEEE,}
+        and~Author Three%
+        \thanks{Manuscript received XXXX; revised XXXX; accepted XXXX.}}
+\markboth{IEEE TRANSACTIONS ON ANTENNAS AND PROPAGATION}%
+{Author \MakeLowercase{\textit{et al.}}: Short Title}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+\input{sections/00_abstract}
+\end{abstract}
+
+\begin{IEEEkeywords}
+Keyword 1, Keyword 2, Keyword 3, Keyword 4.
+\end{IEEEkeywords}
+
+\input{sections/01_introduction}
+\input{sections/02_related_work}
+\input{sections/03_method}
+\input{sections/04_theory}
+\input{sections/05_simulation_setup}
+\input{sections/06_measurement_setup}
+\input{sections/07_results}
+\input{sections/08_discussion}
+\input{sections/09_conclusion}
+
+\section*{Acknowledgment}
+The authors would like to thank...
+
+\bibliographystyle{IEEEtran}
+\bibliography{refs}
+
+\appendices
+\input{sections/99_appendix}
+
+\end{document}
